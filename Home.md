@@ -1,0 +1,12 @@
+# Pixhawk에 사용되는 APM 프로젝트에 익숙해지자
+
+본 페이지는 작성자가 APM에 익숙해지려고 하는데 따로 정리는 해두는게 좋을 것 같아 반쯤 일기장마냥 만든 페이지 입니다.  
+과도한 기대는 하지 말아주세요.
+
+그럼에도 불구하고 읽어보시겠다 하시는 분은 다음 위키 페이지를 참고해주세요.  
+[Pixhawk FMU 보드의 APM 초기 개발환경 구축](https://github.com/whdlgp/pixhawk_initial_with_APM/wiki)
+
+_조영광_  
+whdlgp@gmail.com  
+
+-[[예제로 보는 Pixhawk]]
