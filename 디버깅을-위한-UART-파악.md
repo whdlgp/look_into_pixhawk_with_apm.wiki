@@ -189,7 +189,8 @@ hal.uartA->begin(57600);
 
 이용은
 ```cpp
-::printf("Hello on debug console at %.3f seconds\n", AP_HAL::millis()*0.001f);
+hal.uartA->printf("Hello on UART %s at %.3f seconds\n",
+                 "uartA", AP_HAL::millis()*0.001f);
 ```
 
 debug용 Serial5 포트의 경우 이용은
