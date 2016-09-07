@@ -12,3 +12,4 @@ whdlgp@gmail.com
 -[[예제로 보는 Pixhawk]]  
 -[[스케줄러 이해를 위한 example]]  
 -[[디버깅을 위한 UART 파악]]
+-[[BlueTooth를 이용한 telemetry 이용해보기]]
