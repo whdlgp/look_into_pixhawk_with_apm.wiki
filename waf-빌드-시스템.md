@@ -69,6 +69,13 @@ __업로드 까지__
 ./waf build --target examples/AP_OpticalFlow_test
 ```
 
+업로드 옵션까지 하면 다음과 같다.
+
+```
+./waf configure --board=px4-v2
+./waf build --target examples/AP_OpticalFlow_test --upload
+```
+
 ## 지원하는 범위
 
 waf 를 통해 빌드할 수 있는 소스는 list 명령을 통해 볼 수 있다.
