@@ -49,6 +49,8 @@ parameter를 다 불러왔다면 ctrl+C를 눌러 빠져나온다.
 sim_vehicle.py --console --map --aircraft test
 ```
 
+## 실행 및 몇가지 사용법
+
 이후 시뮬레이션은 mavproxy에서 사용하는 명령어를 사용하면 된다.
 
 몇가지 명령어를 적어두자면,
@@ -64,3 +66,36 @@ auto 모드로 변경하며, 지정된 waypoint로 자동으로 비행한다.
 
 그리고 waypoint를 불러오는 기능도 있지만, 직접 waypoint를 만들수 있는데, 만약 mavproxy를 사용하면 map 창에서 바로 마우스를 이용해 만들 수 있으므로 편리하다.
 
+## SITL 내에서 Optical Flow 센서 사용법
+
+optical flow 용 가상의 데이터를 만들기 위해서는 별도로 파라미터를 수정해줘야 한다.
+
+우선 관련 파라미터를 살펴보도록 하자.
+
+* SIM_FLOW_ENABLE  
+STIL 시뮬레이터를 통해 센서값을 가상으로 만들기 위한 파라미터다. 시뮬레이터를 이용해 테스트 할 것이므로 1로 변경한다.
+* FLOW_ENABLE  
+실제로 이 파라미터가 1이 되어야 센서값 읽기 동작이 수행된다.
+
+파라미터는 mavproxy에서 쉽게 확인할 수 있으며 다음과 같은 명령어로 확인 가능하다.
+
+```
+param show SIM_FLOW_ENABLE
+param show FLOW_ENABLE
+```
+
+세팅은 다음과 같이 하면 된다.
+
+```
+param set SIM_FLOW_ENABLE 1
+param set FLOW_ENABLE 1
+```
+
+그 후 시뮬레이터상으로 다음과 같은 명령어를 통해 센서값을 확인할 수 있다는데, 본인은 직접 센서값 테스트용 테스크를 만들어 확인했기 때문에 실제로 사용해보진 않았다.
+
+```
+module load graph
+graph OPTICAL_FLOW.flow_x OPTICAL_FLOW.flow_y
+```
+
+아무래도 graph를 통해 센서값을 plot 하는 기능으로 보인다.
