@@ -24,3 +24,4 @@ whdlgp@gmail.com
 -[[APM에서 PX4FLOW용 모드를 만들기 위한 사전 준비]]  
 -[[SITL을 이용한 시뮬레이션]]  
 -[[SITL과 Gazebo를 이용한 시뮬레이션]]  
+-[[APM 태스트용 간단한 문구를 프린트하는 모드]]  
